@@ -1,0 +1,91 @@
+/* Home Section */
+/* From Uiverse.io by jeremyssocial */
+@keyframes blinkCursor {
+  50% {
+    border-right-color: transparent;
+  }
+}
+@keyframes typeAndDelete {
+  0%, 10% {
+    width: 0;
+  }
+  45%, 55% {
+    width: 9.5em;
+  } /* adjust width based on content */
+  90%, 100% {
+    width: 0;
+  }
+}
+.terminal-loader {
+  color: goldenrod;
+  font-size: 4em;
+  padding: 1.5em 1em;
+  width: 20em;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-weight: bold;
+  width: 50%;
+}
+
+.text {
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 0.2em solid whitesmoke; /* Cursor */
+  animation: typeAndDelete 4s steps(11) infinite, blinkCursor 0.5s step-end infinite alternate;
+  margin-top: 1.5em;
+}
+
+.home-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.terminal-loader .info {
+  color: whitesmoke;
+  font-size: 24px;
+  width: 100%;
+  margin-top: 28px;
+}
+.terminal-loader .info span {
+  color: goldenrod;
+}
+.image {
+  display: flex;
+  align-items: center;
+  margin-top: 180px;
+  margin-right: 150px;
+  box-shadow: 2px 2px 30px #00eaff59;
+  border-radius: 50%;
+}
+.image img {
+  width: 350px;
+}
+.myBtn {
+  border-bottom-right-radius: 20px !important;
+  border-top-left-radius: 20px !important;
+  background-image: linear-gradient(to right, #AAD9E6, #315F69);
+  box-shadow: 2px 2px 4px whitesmoke;
+  font-weight: bold;
+  margin-left: 35px;
+  z-index: 4;
+}
+.myBtn:hover {
+  background-image: linear-gradient(to right, #4dd1f6, #10363e);
+}
+
+.buttons-container {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.buttons-container button a {
+  text-decoration: none;
+  color: #fff;
+}
+
+/*# sourceMappingURL=HomeSection.css.map */

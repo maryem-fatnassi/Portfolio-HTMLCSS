@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0c0d13;
+  box-shadow: 2px 2px 4px #00eaff;
+  z-index: 5;
+  position: fixed;
+  height: 80px;
+  width: 100%;
+}
+header .logo-container .logo {
+  margin-left: 50px;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  margin-right: 100px;
+  height: 100%;
+}
+
+header nav a {
+  text-decoration: none;
+  color: whitesmoke;
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  padding: 5px 15px;
+  border-radius: 8px;
+}
+
+header nav a:hover {
+  border-bottom: 2px solid goldenrod;
+  color: goldenrod;
+}
+
+/*# sourceMappingURL=Header.css.map */

@@ -1,0 +1,87 @@
+.skills-section {
+  color: #fff;
+  padding: 0px 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  transform: translateY(-60px);
+}
+
+.title {
+  font-size: 25px;
+  color: #76f7ff;
+}
+
+/* === Technical Skills Bars === */
+.tech-skills {
+  max-width: 500px;
+  margin: auto;
+  margin-bottom: 60px;
+}
+.skill-bar {
+  text-align: left;
+  margin-bottom: 25px;
+}
+.skill-bar p {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+.bar {
+  width: 100%;
+  height: 8px;
+  background: #1d1f22;
+  border-radius: 4px;
+  position: relative;
+}
+.bar span {
+  display: block;
+  height: 8px;
+  background: #76f7ff;
+  border-radius: 4px;
+}
+.percent {
+  float: right;
+  margin-top: 5px;
+  font-size: 16px;
+  color: #76f7ff;
+}
+/* ===== Professional Skills Circles ===== */
+.pro-skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+/* الفكرة: دائرة خارجية conic-gradient + دائرة داخلية */
+.circle .outer {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  background: conic-gradient(#76f7ff calc(var(--percent, 90) * 1%), #242628 0%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle .inner {
+  height: 90px;
+  width: 90px;
+  background: #0f1214;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner p {
+  font-size: 20px;
+  margin: 0;
+  color: #76f7ff;
+}
+
+.circle h3 {
+  margin-top: 12px;
+  font-size: 18px;
+}

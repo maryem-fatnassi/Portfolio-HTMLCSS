@@ -1,0 +1,115 @@
+.projects-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+/* From Uiverse.io by vamsidevendrakumar */ 
+.card {
+  width: 280px;
+  height: 360px;
+  perspective: 1000px;
+  margin-top: 100px;
+  /* background: radial-gradient(ellipse at bottom, #0d1d31 0%, #0c0d13 100%); */
+  background-color: transparent;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.999s;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.card-front {
+  /* background-color: #fff; */
+  box-shadow: 2px 2px 4px whitesmoke;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  border: 2px solid #00eaff;
+  border-radius: 10px;
+  justify-content: center;
+  font-size: 24px;
+  transform: rotateY(0deg);
+}
+.card-front h3 {
+  font-size: 33px;
+  text-shadow: 2px 2px 4px gray;
+}
+.card-front h3 span {
+  color: goldenrod;
+}
+.card-back {
+  /* background-color: goldenrod; */
+  box-shadow: 2px 2px 4px whitesmoke;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid goldenrod;
+  border-radius: 10px;
+  font-size: 24px;
+  transform: rotateY(180deg);
+  text-align: center;
+}
+.card-back div.image{
+    display: flex;
+    justify-content: center;
+    border-radius: 0;
+    background-color: transparent;
+    margin-top: 0px; 
+    margin-right: 0px; 
+    box-shadow: none;
+}
+.card-back div.image img{
+    width: 220px;
+    height: 120px;
+    box-shadow: 2px 2px 5px whitesmoke;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.card-back h4 {
+  margin-top: 20px;
+}
+.card-back h4 span{
+  color: goldenrod;
+}
+.card-back p{
+  font-size: 15px;
+  font-weight: 400;
+  width: 230px;
+  text-align: center;
+}
+.card-back .button-container button{
+  border-radius: 30px;
+  font-size: 15px;
+  padding: 8px 18px;
+  background-image: linear-gradient(to right, #BBDFED 0%, #EDDD53 100%);
+  font-weight: bold;
+  box-shadow: 2px 2px 4px whitesmoke;
+  border: none;
+}
+.card-back .button-container button:hover{
+  background-image: linear-gradient(to right, #EDDD53 0%, #BBDFED 100%);
+}
